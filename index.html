@@ -27,6 +27,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:90px}
 body{margin:0;background:var(--wine);color:var(--cream);font-family:var(--sans);font-weight:300;font-size:1.0625rem;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--wine-deep)}
 img,video{display:block;max-width:100%}
@@ -168,8 +169,8 @@ section{padding-block:clamp(70px,10vw,140px)}
 .pair{display:flex;gap:18px;align-items:flex-end}
 .pair figure{margin:0}
 .pair .arch{width:clamp(130px,17vw,230px);aspect-ratio:3/4}
-.pair figure:nth-child(2) .arch{margin-bottom:46px}
-.pair figcaption{margin-top:10px;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);text-align:center}
+.pair figure:nth-child(2){margin-bottom:46px}
+.pair figcaption{margin-top:15px;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);text-align:center}
 .story p.body{color:rgba(251,240,205,.75);max-width:34em;margin-top:24px}
 .quote{font-family:var(--serif);font-style:italic;color:var(--gold);margin-top:26px;font-size:1.2rem}
 
@@ -270,7 +271,7 @@ footer .big{font-family:var(--display);font-size:clamp(3rem,13vw,10rem);line-hei
     <a class="logo" href="#top" aria-label="Table &amp; You home"><img src="media/logo.png" alt="Table &amp; You, home hosting experience" width="872" height="511"></a>
     <nav class="navlinks" id="links" aria-label="Main">
       <a href="#philosophy">Philosophy</a>
-      <a href="#curate">What we curate</a>
+      <a href="#occasions">What we create</a>
       <a href="#reels">Watch</a>
       <a href="#story">Our story</a>
       <a href="#enquire">Enquire</a>
@@ -409,14 +410,19 @@ footer .big{font-family:var(--display);font-size:clamp(3rem,13vw,10rem);line-hei
       <p class="lead rv">From a quiet dinner for six to a long celebration table, we plan the food, the styling and the flow of the evening with you.</p>
     </div>
     <ul class="olist">
-      <li class="rv">Fun Brunches</li>
-      <li class="rv d1">Corporate Events</li>
-      <li class="rv">Close-Circle Feasts</li>
-      <li class="rv d1">Family Gatherings</li>
-      <li class="rv">Proposal Dinners</li>
-      <li class="rv d1">Anniversaries</li>
-      <li class="rv">Dinner Parties</li>
-      <li class="rv d1">Chef&rsquo;s Table Experience</li>
+      <li class="rv">Grazing Table</li>
+      <li class="rv d1">Long Grazing Tablescapes</li>
+      <li class="rv">ODC (Luxury Outdoor Catering Services)</li>
+      <li class="rv d1">Private Dining</li>
+      <li class="rv">Gala Dinner</li>
+      <li class="rv d1">Fun Brunches</li>
+      <li class="rv">Corporate Events</li>
+      <li class="rv d1">Close-Circle Feasts</li>
+      <li class="rv">Family Gatherings</li>
+      <li class="rv d1">Proposal Dinners</li>
+      <li class="rv">Anniversaries</li>
+      <li class="rv d1">Dinner Parties</li>
+      <li class="rv">Chef&rsquo;s Table Experience</li>
     </ul>
   </div>
 </section>
@@ -424,13 +430,13 @@ footer .big{font-family:var(--display);font-size:clamp(3rem,13vw,10rem);line-hei
 <section id="story" style="background:var(--wine-mid)">
   <div class="wrap story">
     <div class="pair">
-      <figure class="rv"><div class="arch"><img src="assets/aditi.jpg" alt="Aditi Raval" loading="lazy" width="438" height="582"></div><figcaption>Aditi</figcaption></figure>
-      <figure class="rv d1"><div class="arch"><img src="assets/chef.jpg" alt="Chef. Jainam in chef whites" loading="lazy" width="438" height="584"></div><figcaption>Chef. Jainam</figcaption></figure>
+      <figure class="rv"><div class="arch"><img src="assets/aditi.jpg" alt="Aditi Raval" loading="lazy" width="438" height="582"></div><figcaption>Aditi Raval</figcaption></figure>
+      <figure class="rv d1"><div class="arch"><img src="assets/chef.jpg" alt="Chef. Jainam Patel in chef whites" loading="lazy" width="438" height="584"></div><figcaption>Chef. Jainam Patel</figcaption></figure>
     </div>
     <div>
       <p class="eyebrow rv">Our story</p>
       <h2 class="h2 rv" style="margin-top:22px">The vision behind <span class="it">Table &amp; You</span></h2>
-      <p class="body rv">For Aditi Raval, a table has never been just a place to serve food. It is where people come together, conversations begin, celebrations happen, and memories are created. With a vision to bring a more thoughtful, artful way of hosting to every occasion, she brings together the art of hosting and the details of hospitality: thoughtfully curated, beautifully presented, and personalised for you.</p>
+      <p class="body rv">For Aditi Raval and Chef. Jainam Patel, a table has never been just a place to serve food. It is where people come together, conversations begin, celebrations happen, and memories are created. With a vision to bring a more thoughtful, artful way of hosting to every occasion, they bring together the art of hosting and the details of hospitality: thoughtfully curated, beautifully presented, and personalised for you.</p>
       <p class="quote rv">&ldquo;Let&rsquo;s create an experience worth gathering around.&rdquo;</p>
     </div>
   </div>
@@ -458,7 +464,7 @@ footer .big{font-family:var(--display);font-size:clamp(3rem,13vw,10rem);line-hei
         <a href="mailto:infotableandyou@gmail.com">infotableandyou@gmail.com</a>
         <span><a href="tel:+918780766155">+91 87807 66155</a> &nbsp;/&nbsp; <a href="tel:+919429717995">+91 94297 17995</a></span>
         <a href="https://www.instagram.com/tableandyou" target="_blank" rel="noopener">Instagram: @tableandyou</a>
-        <span>Pinterest: Table &amp; You</span>
+        <a href="https://pin.it/KQjCJF2Z8" target="_blank" rel="noopener">Pinterest: Table &amp; You</a>
         <span class="m">Table &amp; You, India</span>
       </div>
     </div>
@@ -472,7 +478,7 @@ footer .big{font-family:var(--display);font-size:clamp(3rem,13vw,10rem);line-hei
     <div class="foot">
       <span>Home hosting experience</span>
       <a href="https://www.instagram.com/tableandyou" target="_blank" rel="noopener">Instagram @tableandyou</a>
-      <span>Pinterest: Table &amp; You</span>
+      <a href="https://pin.it/KQjCJF2Z8" target="_blank" rel="noopener">Pinterest: Table &amp; You</a>
       <span>&copy; 2026 Table &amp; You</span>
     </div>
   </div>
