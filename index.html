@@ -1165,10 +1165,23 @@
       margin-top: 26px;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 10px;
       font-size: .98rem;
       max-width: 460px;
       margin-left: auto
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px
+    }
+
+    .contact-item svg {
+      width: 18px;
+      height: 18px;
+      flex: none;
+      color: #7a2a2c
     }
 
     .contact a {
@@ -1875,12 +1888,30 @@
           <div class="arch rv"><img src="media/setup.jpg" alt="Dinner menu card among candles and cocktails"
               loading="lazy" width="1500" height="2000"></div>
           <div class="contact rv">
-            <a href="mailto:infotableandyou@gmail.com">infotableandyou@gmail.com</a>
-            <span><a href="tel:+918780766155">+91 87807 66155</a> &nbsp;/&nbsp; <a href="tel:+919429717995">+91 94297
-                17995</a></span>
-            <a href="https://www.instagram.com/tableandyou" target="_blank" rel="noopener">Instagram: @tableandyou</a>
-            <a href="https://pin.it/KQjCJF2Z8" target="_blank" rel="noopener">Pinterest: Table &amp; You</a>
-            <span class="m">Table &amp; You, India</span>
+            <a class="contact-item" href="mailto:infotableandyou@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span>infotableandyou@gmail.com</span>
+            </a>
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span><a href="tel:+918780766155">+91 87807 66155</a> &nbsp;/&nbsp; <a href="tel:+919429717995">+91 94297 17995</a></span>
+            </div>
+            <a class="contact-item" href="https://wa.me/918780766155" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.93 9.93 0 1 0 12.04 2zm5.79 14.08c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.93-4.36-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+              <span>+91 87807 66155</span>
+            </a>
+            <a class="contact-item" href="https://www.instagram.com/tableandyou" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              <span>@tableandyou</span>
+            </a>
+            <a class="contact-item" href="https://pin.it/KQjCJF2Z8" target="_blank" rel="noopener" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.31c-.05-.83-.09-2.1.02-3 .1-.81.65-5.15.65-5.15s-.17-.34-.17-.83c0-.78.45-1.36 1.01-1.36.48 0 .71.36.71.79 0 .48-.31 1.2-.47 1.87-.13.56.28 1.01.83 1.01 1 0 1.77-1.05 1.77-2.57 0-1.34-.96-2.28-2.34-2.28-1.59 0-2.53 1.2-2.53 2.43 0 .48.19 1 .42 1.28.05.06.05.11.04.17-.04.18-.14.56-.16.64-.03.11-.08.13-.19.08-.72-.34-1.17-1.39-1.17-2.24 0-1.82 1.32-3.5 3.82-3.5 2.01 0 3.57 1.43 3.57 3.34 0 1.99-1.26 3.6-3 3.6-.59 0-1.14-.3-1.33-.67l-.36 1.38c-.13.5-.48 1.13-.72 1.52A10 10 0 1 0 12 2z"/></svg>
+              <span>Table &amp; You</span>
+            </a>
+            <div class="contact-item m">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+              <span>Table &amp; You, India</span>
+            </div>
           </div>
         </div>
       </div>
